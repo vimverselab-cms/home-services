@@ -1,0 +1,10 @@
+{
+  "siteName": "Sera Home Services",
+  "titleTemplate": "%s · Sera Home Services",
+  "defaultImage": "/og-default.png",
+  "defaultImageAlt": "Sera Home Services",
+  "locale": "en_US",
+  "twitterSite": null,
+  "head": [],
+  "schema": null
+}

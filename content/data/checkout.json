@@ -1,0 +1,361 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "image1": {
+    "src": "/assets/img/logo-light.svg",
+    "alt": "Sera Home Services",
+    "title": null,
+    "width": 208,
+    "height": 48,
+    "loading": "eager"
+  },
+  "image2": {
+    "src": "/assets/img/logo-dark.svg",
+    "alt": "",
+    "title": null,
+    "width": 208,
+    "height": 48,
+    "loading": "eager"
+  },
+  "link2": {
+    "text": "Services",
+    "href": "/#services",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Pricing",
+    "href": "/#pricing",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "How it works",
+    "href": "/#how-it-works",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "Areas",
+    "href": "/#areas",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "FAQ",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Your area",
+  "text2": "Bag",
+  "text3": "0",
+  "image3": {
+    "src": "/assets/img/logo-light.svg",
+    "alt": "Sera Home Services",
+    "title": null,
+    "width": 208,
+    "height": 48,
+    "loading": "lazy"
+  },
+  "image4": {
+    "src": "/assets/img/logo-dark.svg",
+    "alt": "",
+    "title": null,
+    "width": 208,
+    "height": 48,
+    "loading": "lazy"
+  },
+  "text4": "Services",
+  "text5": "01",
+  "text6": "Pricing",
+  "text7": "02",
+  "text8": "How it works",
+  "text9": "03",
+  "text10": "Areas",
+  "text11": "04",
+  "text12": "Reviews",
+  "text13": "05",
+  "text14": "FAQ",
+  "text15": "06",
+  "text16": "Your area",
+  "text17": "Light and dark theme",
+  "link7": {
+    "text": "WhatsApp a coordinator",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link8": {
+    "text": "Add another service",
+    "href": "/#services",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link9": {
+    "text": "Continue browsing",
+    "href": "/#services",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text18": "Checkout",
+  "text19": "Confirm your booking.",
+  "text20": "Add your address and a time slot. We will open WhatsApp with the whole booking written out — you press send, and a coordinator confirms the technician with you there.",
+  "text21": "Service bag",
+  "text22": "2",
+  "text23": "Your details",
+  "text24": "3",
+  "text25": "WhatsApp",
+  "text26": "Saved addresses",
+  "text27": "Clear saved details",
+  "text28": "1",
+  "text29": "Who should we call?",
+  "text30": "So the coordinator can confirm the technician and arrival time.",
+  "text31": "Full name",
+  "text32": "Phone number",
+  "text33": "2",
+  "text34": "Where is the job?",
+  "text35": "Full address, area and access notes for the technician.",
+  "text36": "Area",
+  "text37": "Outside our regular coverage — a ৳300 visit charge is added to the estimate.",
+  "text38": "Full address",
+  "text39": "Floor / flat",
+  "text40": "(optional)",
+  "text41": "Lift access",
+  "text42": "Lift",
+  "text43": "No lift",
+  "text44": "Ground",
+  "text45": "3",
+  "text46": "When should we come?",
+  "text47": "Pick a date and a three-hour arrival window. We confirm it on WhatsApp.",
+  "text48": "Preferred date",
+  "text49": "Time slot",
+  "text50": "Anything the technician should know?",
+  "text51": "(optional)",
+  "text52": "Save my details and this address for next time. It stays in this browser only — never on a server.",
+  "text53": "Clear saved details",
+  "text54": "Send booking on WhatsApp",
+  "text55": "Nothing is charged or published here. Your details go to our WhatsApp only and the owner confirms the final price manually. By sending you agree to our",
+  "link10": {
+    "text": "terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text56": "and",
+  "link11": {
+    "text": "privacy policy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text57": "Your booking is ready in WhatsApp",
+  "text58": "Press send there and a coordinator will confirm the technician, time and final price. Nothing has been charged.",
+  "text59": "Reference",
+  "text60": "HS-000000-0000",
+  "link12": {
+    "text": "Open WhatsApp again",
+    "href": "#",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "link13": {
+    "text": "Continue",
+    "href": "/#services",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text61": "Your last 20 bookings are saved only in this browser so you can find the reference again.",
+  "text62": "Your service bag is empty",
+  "text63": "Add a service first, then come back here to choose a date and send the booking.",
+  "link14": {
+    "text": "Browse services",
+    "href": "/#services",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "image5": {
+    "src": "/assets/img/logo-dark.svg",
+    "alt": "Sera Home Services",
+    "title": null,
+    "width": 208,
+    "height": 48,
+    "loading": "lazy"
+  },
+  "text64": "A Dhaka home-services crew for the jobs that keep a home running. Verified people, clear prices, and a real coordinator on WhatsApp.",
+  "text65": "Services",
+  "text66": "Company",
+  "link15": {
+    "text": "Areas we cover",
+    "href": "/#areas",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link16": {
+    "text": "Customer reviews",
+    "href": "/#reviews",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link17": {
+    "text": "30-day warranty",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link18": {
+    "text": "Join as a technician",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link19": {
+    "text": "How Sera works",
+    "href": "/#how-it-works",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text67": "Help",
+  "link20": {
+    "text": "How it works",
+    "href": "/#how-it-works",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link21": {
+    "text": "Pricing policy",
+    "href": "/#pricing",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link22": {
+    "text": "Frequently asked",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link23": {
+    "text": "Your service bag",
+    "href": "/checkout",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link24": {
+    "text": "Booking policy",
+    "href": "/policy#booking",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text68": "Contact",
+  "link25": {
+    "text": "WhatsApp a coordinator",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link26": {
+    "text": "Call us",
+    "href": "tel:+",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link27": {
+    "text": "Email us",
+    "href": "mailto:",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text69": "Address",
+  "text70": "Hours",
+  "text71": "Book",
+  "text72": "Confirm on WhatsApp",
+  "text73": "Technician visits",
+  "text74": "Pay after work",
+  "link28": {
+    "text": "Get service reminders on WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text75": "2026",
+  "text76": "Sera Home Services. Built in Dhaka. All rights reserved.",
+  "link29": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link30": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link31": {
+    "text": "Refund",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link32": {
+    "text": "Booking policy",
+    "href": "/policy#booking",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text77": "Cash",
+  "text78": "bKash",
+  "text79": "Nagad",
+  "text80": "Verified",
+  "text81": "30-day warranty",
+  "text82": "Service bag",
+  "text83": "Your services",
+  "text84": "Final price is confirmed on site.",
+  "text85": "Estimated total",
+  "text86": "৳0",
+  "link33": {
+    "text": "Continue to booking",
+    "href": "/checkout",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text87": "Clear bag",
+  "text88": "Need a technician?"
+}

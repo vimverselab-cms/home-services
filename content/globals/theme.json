@@ -1,0 +1,18 @@
+{
+  "colors": {
+    "primary": "rgb(var(--primary-rgb))",
+    "primaryContrast": "#ffffff",
+    "background": "rgb(var(--bg-rgb))",
+    "surface": "rgb(var(--surface-rgb))",
+    "surfaceAlt": "rgb(var(--surface-2-rgb))",
+    "text": "rgb(var(--text-rgb))",
+    "muted": "rgb(var(--muted-rgb))",
+    "border": "rgb(var(--border-rgb))"
+  },
+  "fonts": {
+    "heading": "'Outfit', sans-serif",
+    "body": "'Manrope', sans-serif"
+  },
+  "radius": "0.625rem",
+  "containerWidth": "72rem"
+}

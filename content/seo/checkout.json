@@ -1,0 +1,28 @@
+{
+  "title": "Confirm your booking — Sera Home Services",
+  "description": "Add your address and time slot, then send your home service booking to Sera on WhatsApp. No payment is taken online; you pay after the work.",
+  "canonical": null,
+  "robots": {
+    "index": false,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/8486978/pexels-photo-8486978.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "imageAlt": null,
+  "og": {
+    "title": "Confirm your booking — Sera Home Services",
+    "description": "Pick a date and slot, add your address and send the booking on WhatsApp. Pay after the work.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": null,
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" media=\"(prefers-color-scheme: light)\" content=\"#F2F6FA\">",
+    "<meta name=\"theme-color\" media=\"(prefers-color-scheme: dark)\" content=\"#07111F\">",
+    "<meta name=\"theme-color\" id=\"theme-color-meta\" content=\"#F2F6FA\">"
+  ]
+}

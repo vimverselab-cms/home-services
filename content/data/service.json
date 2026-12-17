@@ -1,0 +1,285 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "image1": {
+    "src": "/assets/img/logo-light.svg",
+    "alt": "Sera Home Services",
+    "title": null,
+    "width": 208,
+    "height": 48,
+    "loading": "eager"
+  },
+  "image2": {
+    "src": "/assets/img/logo-dark.svg",
+    "alt": "",
+    "title": null,
+    "width": 208,
+    "height": 48,
+    "loading": "eager"
+  },
+  "link2": {
+    "text": "Services",
+    "href": "/#services",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Pricing",
+    "href": "/#pricing",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "How it works",
+    "href": "/#how-it-works",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "Areas",
+    "href": "/#areas",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "FAQ",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Your area",
+  "text2": "Bag",
+  "text3": "0",
+  "image3": {
+    "src": "/assets/img/logo-light.svg",
+    "alt": "Sera Home Services",
+    "title": null,
+    "width": 208,
+    "height": 48,
+    "loading": "lazy"
+  },
+  "image4": {
+    "src": "/assets/img/logo-dark.svg",
+    "alt": "",
+    "title": null,
+    "width": 208,
+    "height": 48,
+    "loading": "lazy"
+  },
+  "text4": "Services",
+  "text5": "01",
+  "text6": "Pricing",
+  "text7": "02",
+  "text8": "How it works",
+  "text9": "03",
+  "text10": "Areas",
+  "text11": "04",
+  "text12": "Reviews",
+  "text13": "05",
+  "text14": "FAQ",
+  "text15": "06",
+  "text16": "Your area",
+  "text17": "Light and dark theme",
+  "link7": {
+    "text": "WhatsApp a coordinator",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link8": {
+    "text": "View service bag",
+    "href": "/checkout",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text18": "Starting from",
+  "text19": "৳0",
+  "text20": "Book now",
+  "text21": "1 / 1",
+  "image5": {
+    "src": "/assets/img/fallback-service.svg",
+    "alt": "",
+    "title": null,
+    "width": 1200,
+    "height": 900,
+    "loading": "lazy"
+  },
+  "image6": {
+    "src": "/assets/img/logo-dark.svg",
+    "alt": "Sera Home Services",
+    "title": null,
+    "width": 208,
+    "height": 48,
+    "loading": "lazy"
+  },
+  "text22": "A Dhaka home-services crew for the jobs that keep a home running. Verified people, clear prices, and a real coordinator on WhatsApp.",
+  "text23": "Services",
+  "text24": "Company",
+  "link9": {
+    "text": "Areas we cover",
+    "href": "/#areas",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link10": {
+    "text": "Customer reviews",
+    "href": "/#reviews",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link11": {
+    "text": "30-day warranty",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link12": {
+    "text": "Join as a technician",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link13": {
+    "text": "How Sera works",
+    "href": "/#how-it-works",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text25": "Help",
+  "link14": {
+    "text": "How it works",
+    "href": "/#how-it-works",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link15": {
+    "text": "Pricing policy",
+    "href": "/#pricing",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link16": {
+    "text": "Frequently asked",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link17": {
+    "text": "Your service bag",
+    "href": "/checkout",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link18": {
+    "text": "Booking policy",
+    "href": "/policy#booking",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text26": "Contact",
+  "link19": {
+    "text": "WhatsApp a coordinator",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link20": {
+    "text": "Call us",
+    "href": "tel:+",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link21": {
+    "text": "Email us",
+    "href": "mailto:",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text27": "Address",
+  "text28": "Hours",
+  "text29": "Book",
+  "text30": "Confirm on WhatsApp",
+  "text31": "Technician visits",
+  "text32": "Pay after work",
+  "link22": {
+    "text": "Get service reminders on WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text33": "2026",
+  "text34": "Sera Home Services. Built in Dhaka. All rights reserved.",
+  "link23": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link24": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link25": {
+    "text": "Refund",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link26": {
+    "text": "Booking policy",
+    "href": "/policy#booking",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text35": "Cash",
+  "text36": "bKash",
+  "text37": "Nagad",
+  "text38": "Verified",
+  "text39": "30-day warranty",
+  "text40": "Service bag",
+  "text41": "Your services",
+  "text42": "Final price is confirmed on site.",
+  "text43": "Estimated total",
+  "text44": "৳0",
+  "link27": {
+    "text": "Continue to booking",
+    "href": "/checkout",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text45": "Clear bag",
+  "text46": "Need a technician?"
+}

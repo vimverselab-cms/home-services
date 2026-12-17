@@ -1,0 +1,28 @@
+{
+  "title": "Privacy, terms, refund and booking policy — Sera Home Services",
+  "description": "Read Sera Home Services' privacy, terms, refund and booking policies: how booking on WhatsApp works, visit charges, cancellations, warranty and refunds.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/8486978/pexels-photo-8486978.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "imageAlt": null,
+  "og": {
+    "title": "Privacy, terms, refund and booking policy — Sera Home Services",
+    "description": "How booking, payment, cancellations, warranty and refunds work at Sera Home Services.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": null,
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" media=\"(prefers-color-scheme: light)\" content=\"#F2F6FA\">",
+    "<meta name=\"theme-color\" media=\"(prefers-color-scheme: dark)\" content=\"#07111F\">",
+    "<meta name=\"theme-color\" id=\"theme-color-meta\" content=\"#F2F6FA\">"
+  ]
+}

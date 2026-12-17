@@ -1,0 +1,126 @@
+{
+  "title": "Sera Home Services — AC, Cleaning, Plumbing & Electricians in Dhaka",
+  "description": "Book AC service, deep cleaning, plumbing, electricians, pest control, painting, appliance repair and house shifting in Dhaka. Verified technicians, clear prices and payment after the work.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/8486978/pexels-photo-8486978.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "imageAlt": null,
+  "og": {
+    "title": "Sera Home Services — Home repairs, handled.",
+    "description": "AC servicing, deep cleaning, plumbing, electrical, pest control, painting, appliance repair and shifting across Dhaka. Verified technicians, fixed prices, pay after the work.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Sera Home Services — Home repairs, handled.",
+    "description": "Verified technicians for AC, cleaning, plumbing, electrical, pest, painting, appliances and shifting in Dhaka."
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "HomeAndConstructionBusiness",
+        "@id": "https://serahome.services/#business",
+        "name": "Sera Home Services",
+        "url": "https://serahome.services/",
+        "image": "https://images.pexels.com/photos/8486978/pexels-photo-8486978.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "description": "Verified home service technicians for AC, cleaning, plumbing, electrical, pest control, painting, appliances and shifting in Dhaka.",
+        "telephone": "+8801817807594",
+        "email": "hello@serahome.services",
+        "priceRange": "৳৳",
+        "currenciesAccepted": "BDT",
+        "paymentAccepted": "Cash, bKash, Nagad",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "House 42, Road 12, Dhanmondi",
+          "addressLocality": "Dhaka",
+          "postalCode": "1209",
+          "addressCountry": "BD"
+        },
+        "areaServed": [
+          "Dhanmondi",
+          "Gulshan",
+          "Banani",
+          "Baridhara",
+          "Uttara",
+          "Mirpur",
+          "Mohammadpur",
+          "Bashundhara R/A",
+          "Badda",
+          "Rampura",
+          "Khilgaon",
+          "Motijheel",
+          "Tejgaon",
+          "Wari",
+          "Old Dhaka",
+          "Savar"
+        ],
+        "openingHoursSpecification": {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Saturday",
+            "Sunday",
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday"
+          ],
+          "opens": "08:00",
+          "closes": "21:00"
+        },
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.8",
+          "reviewCount": "2360",
+          "bestRating": "5"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How does booking work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Choose your service, add it to the bag, pick a date and time slot, and send the booking to our WhatsApp. A coordinator confirms the technician and any visit charge with you there."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I pay online?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Nothing is charged on this website. You pay the technician after the work is finished, in cash or by bKash or Nagad as agreed on WhatsApp."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are your technicians verified?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Every technician is interviewed, ID-checked and rated after each job. Electrical and AC gas work is handled only by trained specialists."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which areas of Dhaka do you cover?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We cover 16 Dhaka neighbourhoods including Dhanmondi, Gulshan, Banani, Uttara, Mirpur and Mohammadpur. Outside these areas, a ৳300 visit charge applies."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" media=\"(prefers-color-scheme: light)\" content=\"#F2F6FA\">",
+    "<meta name=\"theme-color\" media=\"(prefers-color-scheme: dark)\" content=\"#07111F\">",
+    "<meta name=\"theme-color\" id=\"theme-color-meta\" content=\"#F2F6FA\">"
+  ]
+}
